@@ -4,8 +4,7 @@ import { join } from "node:path";
 const MIN_CHARS = 1;
 const MAX_CHARS = 100;
 
-const ENTRY =
-  "fix: revert the 4:58 deploy; production was the test environment";
+const ENTRY = "fix: stop payment retries; retry=3 was the outage";
 
 function validateEntry(text: string): string {
   const trimmed = text.trim();
